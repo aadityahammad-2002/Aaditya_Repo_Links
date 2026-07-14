@@ -66,10 +66,4 @@
   - **Codegnan DSA Project Ideas** (blog, not repo) — 15+ DSA project ideas with real-world framing (useful for StructX's algorithmic side).
 
 ---
-
-## How to use this for your situation
-- **CultivationX (AI-powered dev platform)** → cross-check architecture ideas against `mall-swarm` (Spring Boot microservices at scale) and `ashishpatel26/500-AI-Agents-Projects` (for Mentor/DevDNA-style agent patterns).
-- **StructX (Java AST + AI security layer)** → `iluwatar/java-design-patterns` for clean architecture, `akullpp/awesome-java` for AI-for-Java frameworks (has an LLM/agent section now), and `learnopencv`/`GenAI_Agents` if you extend into more general code-analysis agents.
-- **Portfolio breadth** → `practical-tutorials/project-based-learning` for quick wins across languages when Harish Sir wants to see range beyond just Java/Spring.
-
 All links above are real, verified repos — no placeholder/dead links.
